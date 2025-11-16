@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My To-Do List</h1>
+            <p>Plan your day, achieve your goals.</p>
+        </header>
+        <div class="input-area">
+            <input type="text" placeholder="Add a new task...">
+            <button class="add-task-btn">Add Task</button>
+        </div>
+        <ul class="task-list">
+            <li class="task-item">
+                <span class="checkbox"></span>
+                <span class="task-text">Complete the project proposal</span>
+                <i class="fas fa-trash-alt delete-icon"></i>
+            </li>
+            <li class="task-item">
+                <span class="checkbox"></span>
+                <span class="task-text">Read a chapter of a book</span>
+                <i class="fas fa-trash-alt delete-icon"></i>
+            </li>
+            <li class="task-item">
+                <span class="checkbox"></span>
+                <span class="task-text">Go for a 30-minute walk</span>
+                <i class="fas fa-trash-alt delete-icon"></i>
+            </li>
+        </ul>
+        <footer>
+            <p>3 tasks remaining</p>
+            <div class="filters">
+                <button>All</button>
+                <button>Active</button>
+                <button>Completed</button>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
